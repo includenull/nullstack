@@ -5,7 +5,7 @@ description: Purge low-signal tests to make CI faster, quieter, and better at ca
 
 # Thanos Tests
 
-**Purge every test that gives CI no useful signal. Aim to cut half the suite or more.** Keep the coverage for bugs you'd actually fix.
+**Purge every test that gives CI no useful signal.** Cutting half the suite or more is an ambition. Preserving coverage for bugs you'd actually fix is mandatory.
 
 ## Pick the cuts
 
